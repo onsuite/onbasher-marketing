@@ -1,4 +1,4 @@
-const VERSION = '2.6';
+const VERSION = '2.7';
 const DMG = `/download/Basher-${VERSION}.dmg`;
 const VSIX = '/Applications/Basher.app/Contents/Resources/Basher.vsix';
 
